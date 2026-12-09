@@ -1,0 +1,8 @@
+/* ---------- Responsive ---------- */
+@media (max-width:560px){
+  .nav{padding-top:20px;}
+  .hero{padding-top:48px;}
+  .titleblock .tb-row{flex-direction:column;}
+  .titleblock .tb-cell + .tb-cell{border-left:none; border-top:1px solid var(--grid-line-strong);}
+  .hint{display:none;}
+}
