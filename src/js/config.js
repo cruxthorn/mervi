@@ -3,9 +3,8 @@
 export var DEFAULT_MERMAID_CONFIG = {
   startOnLoad: false,
   securityLevel: 'strict',
-  theme: 'redux-color',
-  look: 'neo',
-  layout: 'elk'
+  theme: 'redux',
+  look: 'classic'
 };
 
 export function resolveMermaidConfig(state){
